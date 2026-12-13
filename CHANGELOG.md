@@ -2,6 +2,10 @@
 
 Install a release with `uv tool install --force git+https://github.com/silencer1127/academic_record_template@<version>`. After updating, run `acad schema` and `acad validate` in your record folder.
 
+## v0.1.1 (2026-12-12)
+
+- A command run outside a record folder prints one line saying so (and how to create one) instead of a Python traceback.
+
 ## v0.1.0 (2026-12-12)
 
 First public release.

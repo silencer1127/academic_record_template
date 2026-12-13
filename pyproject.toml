@@ -1,6 +1,6 @@
 [project]
 name = "acad"
-version = "0.1.0"
+version = "0.1.1"
 description = "Single-source academic record: database, Harvard CV, website data, PDFs, and statistics"
 readme = "README.md"
 license = "MIT"
@@ -28,7 +28,7 @@ pdf2md = [
 ]
 
 [project.scripts]
-acad = "acad.cli:app"
+acad = "acad.cli:run"
 
 [dependency-groups]
 dev = [

@@ -8,7 +8,7 @@ from typing import Annotated
 import typer
 
 from acad import __version__
-from acad.paths import Paths
+from acad.paths import NotARecord, Paths
 
 app = typer.Typer(
     help="Academic record: one database, every output.",
@@ -18,9 +18,20 @@ app = typer.Typer(
 
 RootOption = Annotated[
     Path | None,
-    typer.Option("--root", help="Repository root to use instead of the current one.",
+    typer.Option("--root",
+                 help="Record folder to use instead of the one around the current folder.",
                  exists=True, file_okay=False, resolve_path=True),
 ]
+
+
+def run() -> None:
+    """The `acad` command: the app, with a plain message instead of a traceback when the
+    current folder is not inside a record."""
+    try:
+        app()
+    except NotARecord as err:
+        typer.echo(str(err), err=True)
+        raise SystemExit(1) from None
 
 
 @app.callback()

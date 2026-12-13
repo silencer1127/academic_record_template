@@ -16,10 +16,10 @@ You need a Mac or Linux machine, a terminal, and about 15 minutes. Your record l
 
    On Linux, install uv with its [installer](https://docs.astral.sh/uv/getting-started/installation/), and Typst and Ghostscript from your package manager.
 
-2. **Install `acad`** (this release, `v0.1.0`):
+2. **Install `acad`** (this release, `v0.1.1`):
 
    ```bash
-   uv tool install git+https://github.com/silencer1127/academic_record_template@v0.1.0
+   uv tool install git+https://github.com/silencer1127/academic_record_template@v0.1.1
    ```
 
    If uv warns that `~/.local/bin` is not on your `PATH`, run this once, then open a new terminal window:
@@ -69,10 +69,10 @@ You need a Mac or Linux machine, a terminal, and about 15 minutes. Your record l
 **Updating.** New versions are listed in [CHANGELOG.md](CHANGELOG.md). To move to a newer release, install it over the old one (your record is not touched):
 
 ```bash
-uv tool install --force git+https://github.com/silencer1127/academic_record_template@v0.1.0
+uv tool install --force git+https://github.com/silencer1127/academic_record_template@v0.1.1
 ```
 
-with the new version in place of `v0.1.0`. After an update, run `acad schema` in your record folder to refresh the editor schemas, then `acad validate`.
+with the new version in place of `v0.1.1`. After an update, run `acad schema` in your record folder to refresh the editor schemas, then `acad validate`.
 
 The example record (`src/acad/assets/example/`) belongs to the author of this tool: the name, ORCID, Google Scholar ID and the published papers and preprints are real and public; everything else (contact details, education, training, appointments, the thesis, grants, mentees, abstracts, talks, manuscripts, committees, honors, teaching, the narrative, and every entry marked `FICTIONAL`) is invented to show how each section works.
 
@@ -619,7 +619,7 @@ Your own name is found through `name_variants` in `profile.yaml`, not through th
 
 ## Part 4. Command reference
 
-All commands accept `--root <folder>` (use another repository copy) and `--help`. "Writes" lists every file a command creates or changes. 🌐 = goes online.
+All commands accept `--root <folder>` (use another record folder) and `--help`. "Writes" lists every file a command creates or changes. 🌐 = goes online.
 
 ### Checking
 
@@ -877,7 +877,7 @@ Install the helpers and `acad` as in the Quick start (steps 1 and 2). Your recor
 `acad build md` (full-text markdown for LLMs) needs docling, which is large (PyTorch). Install `acad` with it only if you want that command:
 
 ```bash
-uv tool install --force "acad[pdf2md] @ git+https://github.com/silencer1127/academic_record_template@v0.1.0"
+uv tool install --force "acad[pdf2md] @ git+https://github.com/silencer1127/academic_record_template@v0.1.1"
 ```
 
 **Running the tool from a checkout instead.** To try changes to the code on your own record, make your record folder a uv project that depends on a local clone of this repository (`pyproject.toml` in the record folder):

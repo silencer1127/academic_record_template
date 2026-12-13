@@ -3,8 +3,9 @@ from pathlib import Path
 import pytest
 from typer.testing import CliRunner
 
-from acad.cli import app
-from acad.paths import Paths, find_root
+from acad import __version__
+from acad.cli import app, run
+from acad.paths import NotARecord, Paths, find_root
 
 runner = CliRunner()
 
@@ -17,8 +18,19 @@ def test_find_root_from_a_subfolder():
 
 
 def test_find_root_outside_a_record(tmp_path):
-    with pytest.raises(FileNotFoundError, match="acad init"):
+    with pytest.raises(NotARecord, match="acad init"):
         find_root(tmp_path)
+
+
+def test_command_outside_a_record_prints_one_line(tmp_path, monkeypatch, capsys):
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setattr("sys.argv", ["acad", "info"])
+    with pytest.raises(SystemExit) as exit_:
+        run()
+    assert exit_.value.code == 1
+    err = capsys.readouterr().err
+    assert err.startswith("Not inside an academic record folder") and "Traceback" not in err
+    assert err.count("\n") == 1
 
 
 def test_paths_layout():
@@ -30,4 +42,4 @@ def test_paths_layout():
 def test_info_command():
     result = runner.invoke(app, ["info", "--root", str(SAMPLE)])
     assert result.exit_code == 0
-    assert "acad 0.1.0" in result.output
+    assert f"acad {__version__}" in result.output
