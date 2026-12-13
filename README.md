@@ -6,30 +6,73 @@ The CV follows the HMS CV guidelines. For another format, write your own formatt
 
 ## Quick start
 
-1. Install the tools ([uv](https://docs.astral.sh/uv/), [Typst](https://typst.app) for the CV, Ghostscript for web PDF copies). On a Mac:
+You need a Mac or Linux machine, a terminal, and about 15 minutes. Your record lives in its own folder, separate from this tool; you never need to clone this repository to use it.
+
+1. **Install the helpers**: [uv](https://docs.astral.sh/uv/) (installs Python and `acad`), [Typst](https://typst.app) (typesets the CV) and Ghostscript (compresses web PDF copies). On a Mac with [Homebrew](https://brew.sh):
 
    ```bash
    brew install uv typst ghostscript
    ```
 
-2. Install `acad`:
+   On Linux, install uv with its [installer](https://docs.astral.sh/uv/getting-started/installation/), and Typst and Ghostscript from your package manager.
+
+2. **Install `acad`** (this release, `v0.1.0`):
 
    ```bash
-   uv tool install git+https://github.com/silencer1127/academic_record_template
+   uv tool install git+https://github.com/silencer1127/academic_record_template@v0.1.0
    ```
 
-   (To update later: `uv tool upgrade acad`.)
-3. Create your record folder, either empty or as a copy of the example record:
+   If uv warns that `~/.local/bin` is not on your `PATH`, run this once, then open a new terminal window:
+
+   ```bash
+   uv tool update-shell
+   ```
+
+   Check it works:
+
+   ```bash
+   acad --help
+   ```
+
+3. **Look at the example** (optional). It makes a copy of the example record, builds its CV and opens it; delete the folder afterwards:
+
+   ```bash
+   acad init ~/acad-example --example && cd ~/acad-example && acad build cv harvard && open build/cv/harvard.pdf
+   ```
+
+   (On Linux, use `xdg-open` instead of `open`.)
+
+4. **Create your own record** somewhere permanent:
 
    ```bash
    acad init ~/Academic_Record
    ```
 
+   This writes an empty `data/` with a `profile.yaml` to fill in, `cv/harvard/` (CV settings and your narrative), schemas for editor autocomplete, `.gitignore` and `.env.example`.
+
+5. **Fill in your profile and build**, from inside the record folder:
+
    ```bash
-   acad init ~/Academic_Record_Example --example
+   cd ~/Academic_Record && acad validate && acad build cv harvard
    ```
 
-4. In the record folder, fill in `data/profile.yaml`, then run `acad validate` and `acad build cv harvard`.
+   Then add your papers (`acad add doi <DOI>`, §2.1) and the CV sections (§3.2), copying the example's files as a starting point.
+
+6. **Keep your record in git, privately.** It will hold private things (grant budgets, review scores, notes, mentees), so use a private repository or none. `acad init` already wrote a `.gitignore` that keeps out `build/`, `files/` (your PDFs) and `.env`:
+
+   ```bash
+   cd ~/Academic_Record && git init && git add -A && git commit -m "My academic record"
+   ```
+
+7. **For commands that go online** (`acad add doi`, `enrich`, `metrics`, `oa-check`): copy `.env.example` to `.env` in your record folder and put your email in `ACAD_CONTACT_EMAIL`. Crossref, NCBI and OpenAlex ask for a contact address; it is sent only to them.
+
+**Updating.** New versions are listed in [CHANGELOG.md](CHANGELOG.md). To move to a newer release, install it over the old one (your record is not touched):
+
+```bash
+uv tool install --force git+https://github.com/silencer1127/academic_record_template@v0.1.0
+```
+
+with the new version in place of `v0.1.0`. After an update, run `acad schema` in your record folder to refresh the editor schemas, then `acad validate`.
 
 The example record (`src/acad/assets/example/`) belongs to the author of this tool: the name, ORCID, Google Scholar ID and the published papers and preprints are real and public; everything else (contact details, education, training, appointments, the thesis, grants, mentees, abstracts, talks, manuscripts, committees, honors, teaching, the narrative, and every entry marked `FICTIONAL`) is invented to show how each section works.
 
@@ -37,7 +80,7 @@ Every command runs inside a record folder (or give `--root <folder>`).
 
 **How to use this guide.** Part 1 is the page to keep open: the golden rules and the commands you use most. Part 2 has step-by-step recipes for the things you do now and then (a new paper, a CV update, the website). Parts 3 to 8 are the reference: what to edit where, every command and option, every output file, how the rules work, setup and troubleshooting. Search them when you need a detail.
 
-Companion files: [CLAUDE.md](CLAUDE.md) holds the rules for changing the code (for people and for Claude sessions); [LICENSE](LICENSE) is MIT.
+Companion files: [CHANGELOG.md](CHANGELOG.md) lists the releases; [CLAUDE.md](CLAUDE.md) holds the rules for changing the code (for people and for Claude sessions); [LICENSE](LICENSE) is MIT.
 
 ---
 
@@ -829,20 +872,12 @@ The contact email is `ACAD_CONTACT_EMAIL` in `.env`. Answers are cached in `buil
 
 ### 8.1 Setup on a new machine
 
-```bash
-brew install uv typst ghostscript
-```
-
-```bash
-uv tool install git+https://github.com/silencer1127/academic_record_template
-```
-
-Then, in your record folder, copy `.env.example` to `.env` and fill in `ACAD_CONTACT_EMAIL` (sent to Crossref, NCBI and OpenAlex, as their usage policies ask).
+Install the helpers and `acad` as in the Quick start (steps 1 and 2). Your record folder comes from your own git repository; PDFs in `files/` are not in git, so copy or sync them yourself. Then create `.env` from `.env.example` (step 7).
 
 `acad build md` (full-text markdown for LLMs) needs docling, which is large (PyTorch). Install `acad` with it only if you want that command:
 
 ```bash
-uv tool install "acad[pdf2md] @ git+https://github.com/silencer1127/academic_record_template"
+uv tool install --force "acad[pdf2md] @ git+https://github.com/silencer1127/academic_record_template@v0.1.0"
 ```
 
 **Running the tool from a checkout instead.** To try changes to the code on your own record, make your record folder a uv project that depends on a local clone of this repository (`pyproject.toml` in the record folder):
@@ -861,13 +896,14 @@ package = false
 acad = { path = "../academic_record_template", editable = true }
 ```
 
-Then `uv sync` there, and run every command as `acad …`: code changes in the clone take effect at once.
+Then `uv sync` there, and run every command as `uv run acad …`: code changes in the clone take effect at once.
 
 ### 8.2 Troubleshooting
 
 | Symptom | Fix |
 |---|---|
 | `N validation errors; run acad validate first` | Run `acad validate`; each line gives file:line |
+| `command not found: acad` | `uv tool update-shell`, then open a new terminal window |
 | `typst not found` / `ghostscript not found` | `brew install typst ghostscript` |
 | `docling is not installed` | Install `acad` with `[pdf2md]` (§8.1) |
 | `ACAD_CONTACT_EMAIL is not set` | Create `.env` from `.env.example` |

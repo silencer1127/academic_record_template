@@ -11,6 +11,7 @@ The `acad` tool: it reads an academic record (YAML in a record folder's `data/`)
 - No global installs (brew, global pip) and no pushes without the owner's say-so; `uv run …` (tests, lint, `acad`) is fine.
 - When a command, option, output or rule changes, update `README.md` (Part 1 daily use, Part 2 recipes, Part 3 what to edit, Part 4 command reference, Part 5 inclusion table, Part 6 outputs) in the same change.
 - A new data field gets an example in the example record, and `uv run acad validate --root src/acad/assets/example` stays at 0 errors and 0 warnings.
+- Every change a user would notice gets a line under an `Unreleased` heading in `CHANGELOG.md`. A release: set the version in `pyproject.toml` and `src/acad/__init__.py`, rename `Unreleased` to `vX.Y.Z (date)`, update the `@vX.Y.Z` in the README's install commands, commit, then tag `vX.Y.Z` (annotated). Pushing the tag is the owner's step.
 - Nothing personal in this repository: tests use `tests/fixtures/sample/` (fictional) and the example record; real names, grants, mentees or unpublished work never appear in code, comments, tests or help text. Examples in docstrings use fictional names ("Doe, Jane A.").
 
 ## Data rules
