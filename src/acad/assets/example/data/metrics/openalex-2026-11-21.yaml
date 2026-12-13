@@ -1,0 +1,18 @@
+# Citation counts from OpenAlex (`acad metrics`). Generated; do not edit.
+date: '2026-11-21'
+source: OpenAlex
+author:
+  openalex: A5100402473
+  orcid: 0000-0002-1691-8727
+  works: 64
+  cited_by: 1225
+  h_index: 17
+  i10_index: 26
+  by_year: {2008: 0, 2011: 0, 2012: 5, 2013: 5, 2014: 1, 2016: 1, 2017: 3, 2018: 19, 2019: 30, 2020: 78, 2021: 65, 2022: 104, 2023: 174, 2024: 201, 2025: 245, 2026: 290}
+works:
+  Joshi_BrainSync: {openalex: W2793719316, cited_by: 33, by_year: {2018: 3, 2019: 6, 2020: 6, 2021: 4, 2022: 1, 2023: 7, 2024: 2, 2025: 2, 2026: 2}}
+  Li_JOSA: {openalex: W4401304284, cited_by: 9, by_year: {2025: 2, 2026: 7}}
+  Li_JParc_arXiv: {openalex: W7117775266, cited_by: 0, by_year: {}}
+  Li_JointRegistration_arXiv: {openalex: W4323545007, cited_by: 3, by_year: {2024: 2, 2026: 1}}
+  Li_NLMParameters: {openalex: W2671303007, cited_by: 8, by_year: {2018: 2, 2020: 2, 2021: 1, 2023: 1, 2024: 1, 2026: 1}}
+  Li_SubcorticalDMN: {openalex: W3214890427, cited_by: 106, by_year: {2017: 1, 2022: 18, 2023: 20, 2024: 19, 2025: 30, 2026: 18}}

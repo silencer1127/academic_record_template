@@ -1,0 +1,16 @@
+- title: A fictional pilot study of network biomarkers
+  agency: Example Foundation
+  mechanism: Pilot Award
+  role: Principal Investigator
+  start: 2026-07
+  end: 2028-06
+  direct_costs: 150000
+  description: A fictional grant used by the tests.
+- title: Fictional tools for longitudinal imaging
+  agency: NIH
+  mechanism: R01
+  status: submitted
+  role: Principal Investigator
+  start: 2027-04
+  end: 2032-03
+  review: Scientific review pending, anticipated in October 2026

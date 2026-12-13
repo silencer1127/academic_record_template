@@ -1,0 +1,19 @@
+id: Doe_SalienceNetwork
+type: journal_article
+status: published
+title: Mapping the connectivity of the human salience attention network
+authors:
+  - {name: "Doe, Jian"}
+  - {name: "Patel, William H.", mentee: true}
+  - {name: "Rossi, Bastien"}
+  - {name: "Fischer, Darin D."}
+  - {name: "Kowalski, Adrian V."}
+  - {name: "Hall, Bruce"}
+  - {name: "Berg, Andreas"}
+  - {name: "Okafor, Brian L."}
+journal: {name: NeuroImage, abbrev: NeuroImage}
+volume: 245
+article_number: "118758"
+date: {published: 2021-12, online: 2021-11-20}
+ids: {doi: 10.5555/ni.2021.118758}
+oa: {status: gold, license: cc-by-nc-nd}

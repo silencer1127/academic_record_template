@@ -1,0 +1,44 @@
+# One entry per person: `name` is the spelling every record uses ("Last, Given Middle", with
+# accents). Kept sorted by surname: `acad people sort` (commands that change this file sort it
+# themselves). See README "People's names".
+#
+# - name: Doe, Jane A.
+#   fix:                    # wrong or incomplete spellings seen in records; corrected to `name`
+#   - Doe, Jane
+#   accept:                 # other legitimate names of this person; left as written
+#   - Jones, Anna
+#   not:                    # similar names that are someone else; never asked again
+#   - Doe, J. B.
+#
+# One name per line as above. (In the [ ] form each name would need quotes, because its comma
+# would split it: fix: ["Doe, Jane"].)
+# Real co-authors of the sample papers, and FICTIONAL people (marked).
+- name: Chen, Amy  # FICTIONAL: a different person with a similar name
+- name: Chen, Amy L.  # FICTIONAL
+  not:
+  - Chen, Amy
+- name: Choi, Soyoung
+- name: Chong, Minqi
+- name: Curley, William H.
+- name: Dalca, Adrian V.
+- name: Dougherty, Darin D.
+- name: Edlow, Brian L.
+- name: Fedorenko, Evelina
+- name: Fischl, Bruce
+- name: Gopinath, Karthik
+- name: Guerin, Bastien
+- name: Haddad, Omar  # FICTIONAL
+- name: Horn, Andreas
+- name: Joshi, Anand A.
+- name: Leahy, Richard M.
+- name: Larsen, Ingrid  # FICTIONAL
+- name: Li, Jian
+- name: Novak, Mark D.  # FICTIONAL
+- name: Okafor, Daniel E.  # FICTIONAL
+- name: Park, Elena  # FICTIONAL
+- name: Rivera, Sofia M.  # FICTIONAL
+  fix:
+  - Rivera, Sophia M.
+  accept:
+  - Rivera-Lopez, Sofia M.
+- name: Tuckute, Greta

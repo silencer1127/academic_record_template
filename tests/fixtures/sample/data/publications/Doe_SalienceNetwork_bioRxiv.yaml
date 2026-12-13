@@ -1,0 +1,10 @@
+id: Doe_SalienceNetwork_bioRxiv
+type: preprint
+status: posted
+title: Mapping the connectivity of the human salience attention network
+authors:
+  - {name: "Doe, Jian"}
+  - {name: "Okafor, Brian L."}
+server: {name: bioRxiv}
+date: {published: 2021-05}
+followed_by: [Doe_SalienceNetwork]

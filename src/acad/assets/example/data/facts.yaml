@@ -1,0 +1,7 @@
+# Numbers quoted in CV text (innovations, narrative). Write {{name}} in a text field for the
+# value and {{name.as_of}} for its date (MM/YYYY). Update `value` and `as_of` together.
+# FICTIONAL entries.
+exampletool_downloads:
+  value: 1200
+  as_of: 2026-11
+  about: Downloads of the (fictional) ExampleTool software

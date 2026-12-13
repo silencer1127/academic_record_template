@@ -1,0 +1,13 @@
+id: Doe_PhD2019
+type: thesis
+status: published
+title: Network analysis of the human brain
+authors:
+  - {name: "Doe, Jian"}
+thesis:
+  degree: Ph.D.
+  school: University of Southern California
+  location: Los Angeles, CA
+  advisors: ["Roe, Richard M."]
+  pages: 254
+date: {published: 2019-05}

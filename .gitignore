@@ -1,0 +1,19 @@
+# Python environment and caches (rebuilt per machine with `uv sync`)
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Output of trying the example record in place
+src/acad/assets/example/build/
+src/acad/assets/example/schemas/
+src/acad/assets/example/.vscode/
+src/acad/assets/example/files/
+
+# Secrets
+.env
+
+# OS
+.DS_Store

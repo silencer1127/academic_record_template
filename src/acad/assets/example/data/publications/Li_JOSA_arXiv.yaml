@@ -1,0 +1,18 @@
+id: Li_JOSA_arXiv
+type: preprint
+status: posted
+title: 'JOSA: Joint surface-based registration and atlas construction of brain geometry and function'
+authors:
+  - {name: 'Li, Jian'}
+  - {name: 'Tuckute, Greta'}
+  - {name: 'Fedorenko, Evelina'}
+  - {name: 'Edlow, Brian L.'}
+  - {name: 'Dalca, Adrian V.', equal: senior}
+  - {name: 'Fischl, Bruce', equal: senior}
+server: {name: arXiv}
+date: {published: 2023}
+ids: {doi: 10.48550/arXiv.2311.08544, arxiv: '2311.08544'}
+links:
+  url: https://arxiv.org/pdf/2311.08544.pdf
+abstract: Surface-based cortical registration is an important topic in medical image analysis and facilitates many downstream applications. Current approaches for cortical registration are mainly driven by geometric features, such as sulcal depth and curvature, and often assume that registration of folding patterns leads to alignment of brain function. However, functional variability of anatomically corresponding areas across subjects has been widely reported, particularly in higher-order cognitive areas. In this work, we present JOSA, a novel cortical registration framework that jointly models the mismatch between geometry and function while simultaneously learning an unbiased population-specific atlas. Using a semi-supervised training strategy, JOSA achieves superior registration performance in both geometry and function to the state-of-the-art methods but without requiring functional data at inference. This learning framework can be extended to any auxiliary data to guide spherical registration that is available during training but is difficult or impossible to obtain during inference, such as parcellations, architectonic identity, transcriptomic information, and molecular profiles. By recognizing the mismatch between geometry and function, JOSA provides new insights into the future development of registration methods using joint analysis of the brain structure and function.
+followed_by: [Li_JOSA]

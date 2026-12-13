@@ -1,0 +1,9 @@
+# FICTIONAL example record: a manuscript in preparation.
+id: Li_ExampleAtlas
+type: journal_article
+status: in_preparation
+title: A fictional atlas of functional brain networks
+authors:
+  - {name: 'Li, Jian'}
+  - {name: 'Rivera, Sofia M.', mentee: true}
+  - {name: 'Chen, Amy L.'}

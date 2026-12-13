@@ -1,0 +1,17 @@
+- id: Patel_William
+  name: William Patel
+  person: Patel, William H.
+  category: clinical_trainee
+  start: 2020
+  current_position: Resident Physician, Example Hospital
+  career_stage: Resident
+  mentoring_role: Research mentor
+  meetings: 30-min monthly meetings
+- id: Moreau_Morgan
+  person: Moreau, Morgan K.
+  category: graduate_student
+  start: 2021
+  end: 2026
+  current_position: Ph.D. student, Example University
+  mentoring_role: Research mentor
+  meetings: 1-hour weekly meetings

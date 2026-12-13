@@ -1,0 +1,15 @@
+# Who you are. Name, ORCID and Google Scholar ID are real; contact details are FICTIONAL.
+name: Jian Li
+display_name: Jian Li (Andrew), Ph.D.
+alternative_names: [Andrew Li]
+# How my name appears in author lists ("Last, Given"); used to detect "me".
+name_variants:
+  - Li, Jian
+office_address:
+  - 123 Example Street, Suite 100
+  - Springfield, MA 01101
+work_phone: (617) 555-0100
+work_email: jian.li@example.org
+homepage: https://www.example.org/jian-li
+orcid: 0000-0002-1691-8727
+google_scholar: wSnmjaoAAAAJ

@@ -1,0 +1,16 @@
+id: Doe_EXS2021_SalienceNetwork
+type: abstract
+status: published
+title: Mapping the functional connectome of the salience attention network for targeted neuromodulation
+authors:
+  - {name: "Doe, Jian"}
+  - {name: "Okafor, Brian L."}
+event:
+  name: 21st Annual Meeting of the Example Society for Neuroimaging
+  abbrev: EXS
+  country: Virtual
+  start: 2021-06-21
+date: {published: 2021-06}
+presentation: oral
+presenter: Doe, Jian
+followed_by: [Doe_SalienceNetwork]

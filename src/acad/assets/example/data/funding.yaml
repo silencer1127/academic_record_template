@@ -1,0 +1,47 @@
+# Funded, submitted, training, and unfunded projects.
+#   kind:   research | training | unfunded
+#   status: funded | submitted | not_funded | withdrawn
+# `pi` lists the PI(s) other than me (surnames): one name shows "PI: X", several "MPI: X, Y".
+# Private (CV only, never the website): direct_costs, costs_note, review, status_note,
+# status_as_of. For submitted grants, keep `review`, `status_note` and `status_as_of` current:
+# `status_as_of` is when you last confirmed them; leave it empty if unconfirmed.
+
+# FICTIONAL entries.
+
+# -- Current -------------------------------------------------------------------------------------
+- title: Fictional methods for mapping individual brain networks
+  agency: Example Research Foundation
+  number: ERF-2025-0001
+  mechanism: Investigator Award
+  role: Principal Investigator
+  start: 2025-07
+  end: 2028-06
+  direct_costs: 300000
+  description: A fictional project used to show how a funded grant appears in the CV.
+- title: A fictional multi-site imaging study
+  agency: Example Institutes of Health
+  number: R01-EX000001
+  role: Co-Investigator
+  pi: [Chen]
+  start: 2024-09
+  end: 2029-08
+  description: A fictional project where you are a co-investigator; `pi` names the PI.
+
+# -- Past ----------------------------------------------------------------------------------------
+- title: Fictional training in computational neuroimaging
+  agency: Example Research Foundation
+  kind: training
+  role: Fellow
+  start: 2021-07
+  end: 2023-06
+
+# -- Submitted -----------------------------------------------------------------------------------
+- title: Fictional tools for longitudinal brain imaging
+  agency: Example Institutes of Health
+  mechanism: R01
+  status: submitted
+  role: Principal Investigator
+  start: 2027-04
+  end: 2032-03
+  review: Fictional review status
+  status_as_of: 2026-11

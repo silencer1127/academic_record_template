@@ -1,0 +1,8 @@
+# Professional societies. start/end = membership years; `roles` lists anything beyond
+# plain membership, with its own dates.
+# FICTIONAL entries.
+- start: 2018
+  name: Example Society for Neuroimaging
+  abbrev: EXS
+  roles:
+    - {title: "Member, Trainee Committee", start: 2020, end: 2022}

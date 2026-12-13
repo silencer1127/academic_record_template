@@ -1,0 +1,19 @@
+# FICTIONAL example record: an abstract followed by a paper (left out of the CV's abstracts).
+id: Rivera_EXS2025_NetworkVariability
+type: abstract
+status: published
+title: Individual variability of functional networks in a fictional cohort
+authors:
+  - {name: 'Rivera, Sofia M.', mentee: true}
+  - {name: 'Li, Jian'}
+event:
+  name: Annual Meeting of the Example Society for Neuroimaging
+  abbrev: EXS
+  city: Springfield
+  country: USA
+  start: 2025-03-10
+  end: 2025-03-13
+date: {published: 2025-03}
+presentation: poster
+presenter: Rivera, Sofia M.
+followed_by: [Rivera_NetworkVariability]

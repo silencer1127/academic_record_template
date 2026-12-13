@@ -1,0 +1,12 @@
+# FICTIONAL example talk: a selected oral based on an abstract.
+id: Talk_2026_03_11_EXS
+date: 2026-03-11
+title: A fictional method for overlapping brain networks
+kind: selected_oral
+event: Annual Meeting of the Example Society for Neuroimaging
+event_abbrev: EXS
+location: {city: Riverton, country: USA}
+scope: international
+format: in_person
+recognition: Fictional highlight session
+based_on: [Li_EXS2026_ExampleNetworks]

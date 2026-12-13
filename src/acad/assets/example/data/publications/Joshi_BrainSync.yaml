@@ -1,0 +1,21 @@
+id: Joshi_BrainSync
+type: journal_article
+status: published
+title: Are you thinking what I'm thinking? Synchronization of resting fMRI time-series across subjects
+authors:
+  - {name: 'Joshi, Anand A.'}
+  - {name: 'Chong, Minqi'}
+  - {name: 'Li, Jian'}
+  - {name: 'Choi, Soyoung'}
+  - {name: 'Leahy, Richard M.'}
+journal: {name: NeuroImage, abbrev: NeuroImage}
+publisher: Elsevier
+volume: 172
+pages: 740-752
+date: {published: 2018-05}
+ids: {doi: 10.1016/j.neuroimage.2018.01.058, pmid: 29428580, pmcid: PMC6338442, openalex: W2793719316}
+links:
+  url: https://www.sciencedirect.com/science/article/pii/S1053811918300582?via%3Dihub
+  code: https://neuroimage.usc.edu/neuro/Resources/BrainSync
+oa: {status: gold, license: cc-by-nc-nd, checked: 2026-11-21}
+abstract: We describe BrainSync, an orthogonal transform that allows direct comparison of resting fMRI (rfMRI) time-series across subjects. For this purpose, we exploit the geometry of the rfMRI signal space to propose a novel orthogonal transformation that synchronizes rfMRI time-series across sessions and subjects. When synchronized, rfMRI signals become approximately equal at homologous locations across subjects. The method is based on the observation that rfMRI data exhibit similar connectivity patterns across subjects, as reflected in the pairwise correlations between different brain regions. We show that if the data for two subjects have similar correlation patterns then their time courses can be approximately synchronized by an orthogonal transformation. This transform is unique, invertible, efficient to compute, and preserves the connectivity structure of the original data for all subjects. Analogously to image registration, where we spatially align structural brain images, this temporal synchronization of brain signals across a population, or within-subject across sessions, facilitates cross-sectional and longitudinal studies of rfMRI data. The utility of the BrainSync transform is illustrated through demonstrative simulations and applications including quantification of rfMRI variability across subjects and sessions, cortical functional parcellation across a population, timing recovery in task fMRI data, comparison of task and resting state data, and an application to complex naturalistic stimuli for annotation prediction.

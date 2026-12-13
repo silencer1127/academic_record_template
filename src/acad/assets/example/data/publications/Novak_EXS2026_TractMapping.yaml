@@ -1,0 +1,20 @@
+# FICTIONAL example record: a mentee's award-winning abstract.
+id: Novak_EXS2026_TractMapping
+type: abstract
+status: published
+title: Mapping white matter tracts with a fictional diffusion model
+authors:
+  - {name: 'Novak, Mark D.', mentee: true}
+  - {name: 'Haddad, Omar'}
+  - {name: 'Li, Jian'}
+event:
+  name: Annual Meeting of the Example Society for Neuroimaging
+  abbrev: EXS
+  city: Riverton
+  country: USA
+  start: 2026-03-09
+  end: 2026-03-12
+date: {published: 2026-03}
+presentation: poster
+presenter: Novak, Mark D.
+awards: [Trainee Abstract Award]

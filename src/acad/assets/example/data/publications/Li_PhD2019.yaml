@@ -1,0 +1,18 @@
+# FICTIONAL thesis, to match the fictional education entry.
+id: Li_PhD2019
+type: thesis
+status: published
+title: Mapping functional brain networks with example methods
+authors:
+  - {name: 'Li, Jian'}
+thesis:
+  degree: Ph.D.
+  school: Example University
+  location: Springfield, MA
+  program: Biomedical Engineering
+  advisors: ['Okafor, Daniel E.']
+  committee: ['Okafor, Daniel E.', 'Larsen, Ingrid', 'Haddad, Omar']
+  pages: 180
+publisher: Example University Library
+date: {published: 2019-05}
+abstract: This is a fictional thesis abstract. It shows where the abstract of a thesis goes and how it is carried into the website and the LLM index.

@@ -1,0 +1,25 @@
+# Formally mentored trainees (Harvard CV "Formally Mentored Trainees").
+# person: who the mentee is in people.yaml ("Last, Given"); publications flag them with
+# `mentee: true`. The CV shows `person` as "First Last"; `name` only where it should differ
+# (a nickname). Publication counts are computed and added to `accomplishments`, so
+# `accomplishments` holds only what cannot be computed.
+
+# FICTIONAL entries.
+- id: Novak_Mark
+  person: Novak, Mark D.
+  category: postdoc
+  start: 2025
+  current_position: Research Fellow, Example Hospital
+  career_stage: Research Fellow
+  mentoring_role: Research mentor
+  meetings: 1-hour weekly meetings
+- id: Rivera_Sofia
+  name: Sofia (Sofi) Rivera
+  person: Rivera, Sofia M.
+  category: graduate_student
+  start: 2023
+  end: 2025
+  current_position: Data Scientist, Example Company
+  career_stage: Ph.D. student, Example University
+  mentoring_role: Research mentor
+  meetings: 30-min weekly meetings

@@ -1,0 +1,8 @@
+# Degrees, earliest first. `end` is the date the degree was conferred.
+# FICTIONAL entries.
+- end: 2019-05
+  degree: Ph.D.
+  field: Biomedical Engineering
+  advisors: [Daniel E. Okafor]
+  institution: Example University
+  location: Springfield, MA, USA

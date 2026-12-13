@@ -1,0 +1,16 @@
+id: Moreau_AttentionHubs
+type: journal_article
+status: published
+title: Hubs of brain networks for sustained attention
+authors:
+  - {name: "Moreau, Morgan K.", mentee: true}
+  - {name: "Nguyen, Laura"}
+  - {name: "Berg, Andreas"}
+  - {name: "Doe, Jian", equal: senior}
+  - {name: "Okafor, Brian L.", equal: senior}
+journal: {name: Human Brain Mapping, abbrev: Hum Brain Mapp}
+volume: 46
+issue: 14
+article_number: e70352
+date: {published: 2025-10}
+ids: {doi: 10.5555/hbm.70352}

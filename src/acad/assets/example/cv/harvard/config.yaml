@@ -1,0 +1,32 @@
+# Harvard CV settings (`acad build cv harvard`). Sections with no data are hidden
+# automatically; set a section to false to hide it even when it has data.
+sections:
+  education: true
+  training: true
+  faculty_appointments: true
+  hospital_appointments: true
+  harvard_programs: true
+  other_positions: true
+  leadership: true
+  committees: true
+  societies: true
+  grant_reviews: true
+  editorial: true
+  honors: true
+  funding: true
+  local_teaching: true
+  outside_teaching: true
+  clinical: true
+  teaching_innovations: true
+  tech_innovations: true
+  community: true
+  scholarship: true
+  narrative: true
+
+# Abstracts: those from the last N years (by year; null = all). Award-winning abstracts are
+# always listed; abstracts followed by a paper or presented as a selected oral are left out.
+abstract_window_years: 3
+# Preprints not followed by a paper; optional window in years (null = no window).
+preprint_window_years: null
+# Journal names in citations: full or abbrev (NLM abbreviations).
+journal_names: full

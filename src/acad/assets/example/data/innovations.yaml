@@ -1,0 +1,9 @@
+# Clinical, teaching, and technological innovations. Numbers that change over time come from
+# facts.yaml: {{name}} is the value, {{name.as_of}} its date (MM/YYYY).
+
+# FICTIONAL entries.
+- kind: technological
+  start: 2022
+  title: ExampleTool, a fictional software package for network analysis
+  description: I developed ExampleTool, downloaded {{exampletool_downloads}} times as of {{exampletool_downloads.as_of}}.
+  links: [https://example.org/exampletool]

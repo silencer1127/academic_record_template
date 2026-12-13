@@ -1,0 +1,22 @@
+# Local teaching and training. `kind` picks the Harvard CV subsection:
+#   course, trainee_teaching, clinical_supervision, research_supervision, peer_teaching
+# Courses are grouped under `institution`; `school` is shown in the row.
+
+# FICTIONAL entries.
+
+# -- Teaching of students in courses -------------------------------------------------------------
+- kind: course
+  start: 2025-01
+  end: 2025-05
+  title: "EX 501: Introduction to Brain Imaging Analysis"
+  audience: Graduate students
+  institution: Example University
+  school: School of Engineering
+  effort: Two 1-hr guest lectures
+
+# -- Research supervisory and training responsibilities ------------------------------------------
+- kind: research_supervision
+  start: 2024
+  title: Supervision of research assistants (1-2 per year)
+  institution: Example Hospital
+  effort: One 30-minute meeting a week with each assistant

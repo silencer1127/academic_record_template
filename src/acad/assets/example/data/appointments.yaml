@@ -1,0 +1,26 @@
+# Appointments and positions. `kind` picks the Harvard CV section:
+#   faculty, hospital, harvard_program, other_professional, leadership (needs `scope`).
+# A missing `end` means current. `division` is shown above `department`.
+
+# FICTIONAL entries.
+- kind: faculty
+  start: 2024-06
+  title: Assistant Professor
+  department: Department of Radiology
+  institution: Example Medical School
+  location: Springfield, MA, USA
+- kind: hospital
+  start: 2024-06
+  title: Assistant Investigator
+  department: Example Imaging Center
+  institution: Example Hospital
+  location: Springfield, MA, USA
+- kind: other_professional
+  start: 2023
+  title: Scientific Advisor
+  institution: Example Imaging Consortium
+- kind: leadership
+  scope: local
+  start: 2025
+  title: Director, Example Imaging Core
+  institution: Example Hospital

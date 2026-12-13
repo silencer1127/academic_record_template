@@ -1,0 +1,17 @@
+# FICTIONAL example record (fictional authors, journal and DOI).
+id: Rivera_NetworkVariability
+type: journal_article
+status: published
+title: Individual variability of functional networks in a fictional example cohort
+authors:
+  - {name: 'Rivera, Sofia M.', mentee: true}
+  - {name: 'Chen, Amy L.'}
+  - {name: 'Li, Jian'}
+journal: {name: Journal of Example Neuroscience, abbrev: J Example Neurosci}
+publisher: Example Press
+volume: 12
+issue: 3
+pages: 101-115
+date: {published: 2025-09, online: 2025-07-02}
+ids: {doi: 10.5555/example.2025.0001}
+oa: {status: green, embargo: 12}

@@ -1,0 +1,18 @@
+# FICTIONAL example record: an abstract presented as a selected oral (see the talk).
+id: Li_EXS2026_ExampleNetworks
+type: abstract
+status: published
+title: A fictional method for overlapping brain networks
+authors:
+  - {name: 'Li, Jian'}
+  - {name: 'Chen, Amy L.'}
+event:
+  name: Annual Meeting of the Example Society for Neuroimaging
+  abbrev: EXS
+  city: Riverton
+  country: USA
+  start: 2026-03-09
+  end: 2026-03-12
+date: {published: 2026-03}
+presentation: oral
+presenter: Li, Jian

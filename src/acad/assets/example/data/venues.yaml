@@ -1,0 +1,154 @@
+  - name: Medical Image Analysis
+    kind: journal
+    publisher: Elsevier
+    issn: [1361-8415, 1361-8423]
+    policy_url: https://openpolicyfinder.jisc.ac.uk/publication/16038
+    model: hybrid
+    oa_default: green
+    embargo_default: 0
+    policy:
+      checked: 2026-11-19
+      submitted:
+        - embargo_months: 0
+          locations: [Any Website, 'Named Repository (arXiv, RePEC)']
+          conditions: [Upon publishing must link to published article with DOI]
+      accepted:
+        - embargo_months: 0
+          licenses: [CC BY-NC-ND]
+          locations: [Author's Homepage, 'Named Repository (arXiv, RePEC)']
+          conditions: [Must link to publisher version with DOI]
+          notes:
+            - Authors can share their accepted manuscript immediately by updating a preprint in arXiv or RePEc with the accepted manuscript
+        - embargo_months: 24
+          licenses: [CC BY-NC-ND]
+          locations: [Institutional Repository, Subject Repository]
+          conditions: [Must link to publisher version with DOI]
+        - embargo_months: 12
+          licenses: [CC BY-NC-ND]
+          locations: [Institutional Repository, Subject Repository]
+          conditions:
+            - Must link to published article with DOI
+            - Publisher source must be acknowledged with citation
+          prerequisites: [Wellcome Trust, UKRI, Research England (UKRI)]
+      published:
+        - embargo_months: 0
+          fee: true
+          licenses: [CC BY-NC-ND 4.0, CC BY-NC]
+          locations:
+            - Named Repository (PubMed Central, Research for Development Repository, ESRC Research Catalogue)
+            - Non-Commercial Repository
+            - Non-Commercial Website
+            - Journal Website
+          conditions: [Published source must be acknowledged with citation]
+        - embargo_months: 0
+          fee: true
+          licenses: [CC BY]
+          locations:
+            - Any Website
+            - Institutional Repository
+            - Named Repository (PubMed Central, Research for Development Repository, ESRC Research Catalogue)
+            - Subject Repository
+            - Journal Website
+          conditions: [Published source must be acknowledged with citation]
+        - embargo_months: 0
+          fee: true
+          licenses: [CC BY]
+          locations:
+            - Any Repository
+            - Institutional Repository
+            - Named Repository (PubMed Central, Research for Development Repository, ESRC Research Catalogue)
+            - Subject Repository
+            - Journal Website
+          prerequisites:
+            - Wellcome Trust
+            - British Heart Foundation
+            - Versus Arthritis
+            - Biotechnology and Biological Sciences Research Council
+            - Blood Cancer UK
+            - Gates Foundation
+            - Cancer Research UK
+            - Chief Scientist Office, Scottish Executive
+            - Department of Health & Social Care (2014)
+            - Vivensa Foundation
+            - European Research Council
+            - Medical Research Council
+            - Motor Neuron Disease Association
+            - Parkinson's UK
+            - Telethon Foundation
+            - National Institute for Health and Care Research
+  - name: NeuroImage
+    kind: journal
+    publisher: Elsevier
+    issn: [1053-8119]
+    policy_url: https://openpolicyfinder.jisc.ac.uk/publication/11398
+    model: gold
+    oa_default: gold
+    policy:
+      checked: 2026-11-19
+      submitted:
+        - embargo_months: 0
+          licenses: [CC BY-NC-ND]
+          locations:
+            - Named Repository (PubMed Central)
+            - Non-Commercial Repository
+            - Non-Commercial Website
+          conditions:
+            - Publisher source must be acknowledged with citation
+            - Must link to publisher version with DOI
+        - embargo_months: 0
+          licenses: [CC BY]
+          locations: [Any Website, Named Repository (PubMed Central)]
+          conditions:
+            - Publisher source must be acknowledged with citation
+            - Must link to publisher version with DOI
+      accepted:
+        - embargo_months: 0
+          licenses: [CC BY-NC-ND]
+          locations:
+            - Named Repository (PubMed Central)
+            - Non-Commercial Repository
+            - Non-Commercial Website
+          conditions:
+            - Publisher source must be acknowledged with citation
+            - Must link to publisher version with DOI
+        - embargo_months: 0
+          licenses: [CC BY]
+          locations: [Any Website, Named Repository (PubMed Central)]
+          conditions:
+            - Publisher source must be acknowledged with citation
+            - Must link to publisher version with DOI
+      published:
+        - embargo_months: 0
+          licenses: [CC BY]
+          locations:
+            - Any Website
+            - Named Repository (PubMed Central)
+            - Journal Website
+          conditions:
+            - Publisher source must be acknowledged with citation
+            - Must link to publisher version with DOI
+        - embargo_months: 0
+          licenses: [CC BY-NC-ND]
+          locations:
+            - Named Repository (PubMed Central)
+            - Non-Commercial Repository
+            - Non-Commercial Website
+            - Journal Website
+          conditions:
+            - Publisher source must be acknowledged with citation
+            - Must link to publisher version with DOI
+  - name: IEEE International Symposium on Biomedical Imaging
+    kind: conference
+    publisher: IEEE
+    oa_default: green
+    embargo_default: 0
+  - name: Medical Imaging with Deep Learning
+    kind: conference
+    publisher: PMLR
+    oa_default: gold
+  - name: Journal of Example Neuroscience  # FICTIONAL
+    kind: journal
+    publisher: Example Press
+    model: hybrid
+    oa_default: green
+    embargo_default: 12

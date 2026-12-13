@@ -1,0 +1,11 @@
+# FICTIONAL example talk.
+id: Talk_2024_11_05_ExampleHospital
+date: 2024-11-05
+title: An introduction to fictional network analysis
+kind: seminar
+series: Imaging seminar series
+host: Example Imaging Center
+institution: Example Hospital
+location: {city: Springfield, region: MA, country: USA}
+scope: local
+format: virtual

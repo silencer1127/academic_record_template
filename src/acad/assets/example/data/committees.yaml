@@ -1,0 +1,16 @@
+# Committee service, grouped in the CV by `scope` (local, regional, national, international).
+# `roles` are the titles held, each with its own dates when they differ from the entry's.
+
+# FICTIONAL entries.
+- scope: local
+  start: 2024
+  name: Example Imaging Center Seminar Committee
+  institution: Example Hospital
+  roles:
+    - title: Chair
+- scope: international
+  start: 2025
+  end: 2026
+  name: Program Committee, Annual Meeting of the Example Society for Neuroimaging
+  roles:
+    - title: Member

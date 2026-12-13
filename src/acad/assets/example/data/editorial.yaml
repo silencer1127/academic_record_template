@@ -1,0 +1,16 @@
+# Editorial activities. FICTIONAL entries.
+# Journals I have reviewed for (ad hoc), alphabetical.
+reviewer:
+  - Example Journal of Brain Imaging
+  - Journal of Example Neuroscience
+
+# Conferences I have reviewed for; a missing `end` means ongoing.
+conference_reviewer:
+  - start: 2021
+    name: Annual Meeting of the Example Society for Neuroimaging
+    abbrev: EXS
+
+roles:
+  - role: Review Editor
+    publication: Journal of Example Neuroscience
+    start: 2024

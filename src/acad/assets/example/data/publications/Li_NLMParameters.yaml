@@ -1,0 +1,23 @@
+id: Li_NLMParameters
+type: conference_paper
+status: published
+title: Parameter selection for optimized non-local means filtering of task fMRI
+authors:
+  - {name: 'Li, Jian'}
+  - {name: 'Leahy, Richard M.'}
+proceedings: {name: IEEE 14th International Symposium on Biomedical Imaging}
+event:
+  name: IEEE 14th International Symposium on Biomedical Imaging
+  abbrev: ISBI
+  city: Melbourne
+  country: Australia
+  start: 2017-04-18
+  end: 2017-04-21
+publisher: IEEE
+pages: 476-480
+date: {published: 2017-04}
+ids: {doi: 10.1109/ISBI.2017.7950564, openalex: W2671303007}
+links:
+  url: http://ieeexplore.ieee.org/document/7950564/
+oa: {status: green, embargo: 0, checked: 2026-11-21}
+abstract: Non-local means (NLM) filtering of fMRI can reduce noise while preserving spatial structure. We have developed a variant called temporal-NLM (tNLM) which uses similarity in time-series between voxels as the basis for computing the weights in the filter. Using tNLM, dynamic fMRI data can be denoised while spatial boundaries between functionally distinct areas in the brain tend to be preserved. The degree of smoothing in tNLM is determined by a parameter h. Here we describe a procedure for selection of h to optimize our ability to differentiate functionally discrete brain regions. We demonstrate the method in application to optimized filtering of task fMRI data.
