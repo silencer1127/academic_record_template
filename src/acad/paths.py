@@ -27,4 +27,3 @@ class Paths:
         self.files = self.root / "files"
         self.build = self.root / "build"
         self.cv = self.root / "cv"
-        self.reports = self.root / "reports"
