@@ -4,9 +4,10 @@ type: journal_article
 status: submitted
 title: White matter tract mapping with a fictional diffusion model
 authors:
-  - {name: 'Novak, Mark D.', mentee: true}
-  - {name: 'Haddad, Omar'}
-  - {name: 'Li, Jian'}
+  - name: Novak, Mark D.
+    mentee: true
+  - name: Haddad, Omar
+  - name: Li, Jian
 journal: {name: Journal of Example Neuroscience}
 date: {submitted: 2026-10}
 notes: Private note, shown nowhere outside your own files.

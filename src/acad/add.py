@@ -241,16 +241,15 @@ def _follow_ups(db: Database, kind: str, title: str) -> list[str]:
 
 
 def to_node(rec: dict[str, Any]) -> CommentedMap:
-    """Our YAML layout: one flow line per author and for journal/date/ids/oa; event as a block."""
+    """Our YAML layout: each author as a block ("- name: Last, Given" then its flags, so no name
+    needs quotes); one flow line for journal/date/ids/oa; event as a block."""
     node = CommentedMap()
     for key in sorted(rec, key=FIELD_ORDER.index):
         value = rec[key]
         if key == "authors":
             seq = CommentedSeq()
             for a in value:
-                m = CommentedMap(a)
-                m.fa.set_flow_style()
-                seq.append(m)
+                seq.append(CommentedMap(a))
             node[key] = seq
         elif isinstance(value, dict):
             m = CommentedMap((k, yaml_value(k, v)) for k, v in value.items())

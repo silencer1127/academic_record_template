@@ -4,8 +4,8 @@ type: abstract
 status: published
 title: A fictional method for overlapping brain networks
 authors:
-  - {name: 'Li, Jian'}
-  - {name: 'Chen, Amy L.'}
+  - name: Li, Jian
+  - name: Chen, Amy L.
 event:
   name: Annual Meeting of the Example Society for Neuroimaging
   abbrev: EXS

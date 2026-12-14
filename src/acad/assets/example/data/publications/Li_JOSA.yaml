@@ -3,12 +3,14 @@ type: journal_article
 status: published
 title: 'JOSA: Joint surface-based registration and atlas construction of brain geometry and function'
 authors:
-  - {name: 'Li, Jian'}
-  - {name: 'Tuckute, Greta'}
-  - {name: 'Fedorenko, Evelina'}
-  - {name: 'Edlow, Brian L.'}
-  - {name: 'Dalca, Adrian V.', equal: senior}
-  - {name: 'Fischl, Bruce', equal: senior}
+  - name: Li, Jian
+  - name: Tuckute, Greta
+  - name: Fedorenko, Evelina
+  - name: Edlow, Brian L.
+  - name: Dalca, Adrian V.
+    equal: senior
+  - name: Fischl, Bruce
+    equal: senior
 journal: {name: Medical Image Analysis, abbrev: Med. Image Anal.}
 publisher: Elsevier
 volume: 98

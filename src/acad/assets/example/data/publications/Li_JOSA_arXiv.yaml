@@ -3,12 +3,14 @@ type: preprint
 status: posted
 title: 'JOSA: Joint surface-based registration and atlas construction of brain geometry and function'
 authors:
-  - {name: 'Li, Jian'}
-  - {name: 'Tuckute, Greta'}
-  - {name: 'Fedorenko, Evelina'}
-  - {name: 'Edlow, Brian L.'}
-  - {name: 'Dalca, Adrian V.', equal: senior}
-  - {name: 'Fischl, Bruce', equal: senior}
+  - name: Li, Jian
+  - name: Tuckute, Greta
+  - name: Fedorenko, Evelina
+  - name: Edlow, Brian L.
+  - name: Dalca, Adrian V.
+    equal: senior
+  - name: Fischl, Bruce
+    equal: senior
 server: {name: arXiv}
 date: {published: 2023}
 ids: {doi: 10.48550/arXiv.2311.08544, arxiv: '2311.08544'}

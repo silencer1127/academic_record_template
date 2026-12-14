@@ -3,11 +3,11 @@ type: journal_article
 status: published
 title: Are you thinking what I'm thinking? Synchronization of resting fMRI time-series across subjects
 authors:
-  - {name: 'Joshi, Anand A.'}
-  - {name: 'Chong, Minqi'}
-  - {name: 'Li, Jian'}
-  - {name: 'Choi, Soyoung'}
-  - {name: 'Leahy, Richard M.'}
+  - name: Joshi, Anand A.
+  - name: Chong, Minqi
+  - name: Li, Jian
+  - name: Choi, Soyoung
+  - name: Leahy, Richard M.
 journal: {name: NeuroImage, abbrev: NeuroImage}
 publisher: Elsevier
 volume: 172

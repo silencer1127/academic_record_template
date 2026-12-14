@@ -4,6 +4,7 @@ type: journal_article
 status: in_preparation
 title: A fictional atlas of functional brain networks
 authors:
-  - {name: 'Li, Jian'}
-  - {name: 'Rivera, Sofia M.', mentee: true}
-  - {name: 'Chen, Amy L.'}
+  - name: Li, Jian
+  - name: Rivera, Sofia M.
+    mentee: true
+  - name: Chen, Amy L.

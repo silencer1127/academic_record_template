@@ -3,11 +3,13 @@ type: preprint
 status: posted
 title: 'JParc: Joint cortical surface parcellation with registration'
 authors:
-  - {name: 'Li, Jian'}
-  - {name: 'Gopinath, Karthik'}
-  - {name: 'Edlow, Brian L.'}
-  - {name: 'Dalca, Adrian V.', equal: senior}
-  - {name: 'Fischl, Bruce', equal: senior}
+  - name: Li, Jian
+  - name: Gopinath, Karthik
+  - name: Edlow, Brian L.
+  - name: Dalca, Adrian V.
+    equal: senior
+  - name: Fischl, Bruce
+    equal: senior
 server: {name: arXiv}
 date: {published: 2025}
 ids: {doi: 10.48550/arXiv.2512.22485, arxiv: '2512.22485'}

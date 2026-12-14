@@ -95,7 +95,7 @@ def test_journal_article(repo, http):
     assert path == "data/publications/Moreau_HubsFMRI.yaml"
     assert not [i for i in issues if i.level == "error"]
     text = (repo / path).read_text()
-    assert "  - {name: 'Moreau, Morgan K.', mentee: true}\n" in text
+    assert "  - name: Moreau, Morgan K.\n    mentee: true\n" in text
     assert "date: {online: 2026-10-02}\n" in text
 
     db = Database.load(Paths(repo))

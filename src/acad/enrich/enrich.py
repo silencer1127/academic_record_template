@@ -256,11 +256,10 @@ def apply(db: Database, changes: list[Change]) -> list[Path]:
 
 
 def _author_nodes(authors: list[dict[str, Any]]) -> CommentedSeq:
+    """Authors as blocks ("- name: Last, Given" then its flags), as `acad add doi` writes them."""
     seq = CommentedSeq()
     for a in authors:
-        m = CommentedMap(a)
-        m.fa.set_flow_style()
-        seq.append(m)
+        seq.append(CommentedMap(a))
     return seq
 
 

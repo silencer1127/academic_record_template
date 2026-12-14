@@ -3,14 +3,14 @@ type: preprint
 status: posted
 title: Mapping the subcortical connectivity of the human default mode network
 authors:
-  - {name: 'Li, Jian'}
-  - {name: 'Curley, William H.'}
-  - {name: 'Guerin, Bastien'}
-  - {name: 'Dougherty, Darin D.'}
-  - {name: 'Dalca, Adrian V.'}
-  - {name: 'Fischl, Bruce'}
-  - {name: 'Horn, Andreas'}
-  - {name: 'Edlow, Brian L.'}
+  - name: Li, Jian
+  - name: Curley, William H.
+  - name: Guerin, Bastien
+  - name: Dougherty, Darin D.
+  - name: Dalca, Adrian V.
+  - name: Fischl, Bruce
+  - name: Horn, Andreas
+  - name: Edlow, Brian L.
 server: {name: bioRxiv}
 date: {published: 2021-07-14}
 ids: {doi: 10.1101/2021.07.13.452265}

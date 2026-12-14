@@ -4,9 +4,10 @@ type: abstract
 status: published
 title: Mapping white matter tracts with a fictional diffusion model
 authors:
-  - {name: 'Novak, Mark D.', mentee: true}
-  - {name: 'Haddad, Omar'}
-  - {name: 'Li, Jian'}
+  - name: Novak, Mark D.
+    mentee: true
+  - name: Haddad, Omar
+  - name: Li, Jian
 event:
   name: Annual Meeting of the Example Society for Neuroimaging
   abbrev: EXS

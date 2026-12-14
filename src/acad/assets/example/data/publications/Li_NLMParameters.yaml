@@ -3,8 +3,8 @@ type: conference_paper
 status: published
 title: Parameter selection for optimized non-local means filtering of task fMRI
 authors:
-  - {name: 'Li, Jian'}
-  - {name: 'Leahy, Richard M.'}
+  - name: Li, Jian
+  - name: Leahy, Richard M.
 proceedings: {name: IEEE 14th International Symposium on Biomedical Imaging}
 event:
   name: IEEE 14th International Symposium on Biomedical Imaging

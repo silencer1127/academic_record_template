@@ -4,9 +4,10 @@ type: journal_article
 status: published
 title: Individual variability of functional networks in a fictional example cohort
 authors:
-  - {name: 'Rivera, Sofia M.', mentee: true}
-  - {name: 'Chen, Amy L.'}
-  - {name: 'Li, Jian'}
+  - name: Rivera, Sofia M.
+    mentee: true
+  - name: Chen, Amy L.
+  - name: Li, Jian
 journal: {name: Journal of Example Neuroscience, abbrev: J Example Neurosci}
 publisher: Example Press
 volume: 12

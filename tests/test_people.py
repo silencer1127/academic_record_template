@@ -331,6 +331,21 @@ def test_rename_preview_then_write(repo):
     assert not [i for i in validate(db) if i.level == "error" or "people.yaml" in i.message]
 
 
+def test_rename_in_block_style_authors(repo):
+    """Authors written one key per line ("- name: Last, Given", no quotes) are renamed in place."""
+    path = repo / "data/publications/Moreau_AttentionHubs.yaml"
+    text = _text(repo, "data/publications/Moreau_AttentionHubs.yaml")
+    path.write_text(text.replace('  - {name: "Moreau, Morgan K.", mentee: true}\n',
+                                 "  - name: Moreau, Morgan K.\n    mentee: true\n"),
+                    encoding="utf-8")
+    result = runner.invoke(app, ["people", "rename", "Moreau, Morgan K.", "Moreau, Morgan Kate",
+                                 "--write", "--root", str(repo)])
+    assert result.exit_code == 0, result.output
+    assert "  - name: Moreau, Morgan Kate\n    mentee: true\n" in path.read_text(encoding="utf-8")
+    from acad.validate import validate
+    assert not [i for i in validate(Database.load(Paths(repo))) if i.level == "error"]
+
+
 def test_rename_mentee_and_no_fix(repo):
     result = runner.invoke(app, ["people", "rename", "Patel, William H.", "Patel, William Henry",
                                  "--no-fix", "--write", "--root", str(repo)])

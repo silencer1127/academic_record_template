@@ -3,12 +3,14 @@ type: preprint
 status: posted
 title: Joint cortical registration of geometry and function using semi-supervised learning
 authors:
-  - {name: 'Li, Jian'}
-  - {name: 'Tuckute, Greta'}
-  - {name: 'Fedorenko, Evelina'}
-  - {name: 'Edlow, Brian L.'}
-  - {name: 'Fischl, Bruce', equal: senior}
-  - {name: 'Dalca, Adrian V.', equal: senior}
+  - name: Li, Jian
+  - name: Tuckute, Greta
+  - name: Fedorenko, Evelina
+  - name: Edlow, Brian L.
+  - name: Fischl, Bruce
+    equal: senior
+  - name: Dalca, Adrian V.
+    equal: senior
 server: {name: arXiv}
 date: {published: 2023}
 ids: {doi: 10.48550/arXiv.2303.01592, arxiv: '2303.01592'}

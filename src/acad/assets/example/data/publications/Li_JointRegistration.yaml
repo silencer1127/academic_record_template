@@ -3,12 +3,14 @@ type: conference_paper
 status: published
 title: Joint cortical registration of geometry and function via semi-supervised learning
 authors:
-  - {name: 'Li, Jian'}
-  - {name: 'Tuckute, Greta'}
-  - {name: 'Fedorenko, Evelina'}
-  - {name: 'Edlow, Brian L.'}
-  - {name: 'Fischl, Bruce', equal: senior}
-  - {name: 'Dalca, Adrian V.', equal: senior}
+  - name: Li, Jian
+  - name: Tuckute, Greta
+  - name: Fedorenko, Evelina
+  - name: Edlow, Brian L.
+  - name: Fischl, Bruce
+    equal: senior
+  - name: Dalca, Adrian V.
+    equal: senior
 proceedings: {name: Medical Imaging with Deep Learning}
 event:
   name: Medical Imaging with Deep Learning

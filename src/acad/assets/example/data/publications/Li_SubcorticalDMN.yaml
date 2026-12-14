@@ -3,14 +3,14 @@ type: journal_article
 status: published
 title: Mapping the subcortical connectivity of the human default mode network
 authors:
-  - {name: 'Li, Jian'}
-  - {name: 'Curley, William H.'}
-  - {name: 'Guerin, Bastien'}
-  - {name: 'Dougherty, Darin D.'}
-  - {name: 'Dalca, Adrian V.'}
-  - {name: 'Fischl, Bruce'}
-  - {name: 'Horn, Andreas'}
-  - {name: 'Edlow, Brian L.'}
+  - name: Li, Jian
+  - name: Curley, William H.
+  - name: Guerin, Bastien
+  - name: Dougherty, Darin D.
+  - name: Dalca, Adrian V.
+  - name: Fischl, Bruce
+  - name: Horn, Andreas
+  - name: Edlow, Brian L.
 journal: {name: NeuroImage, abbrev: NeuroImage}
 publisher: Elsevier
 volume: 245

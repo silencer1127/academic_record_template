@@ -4,7 +4,7 @@ type: thesis
 status: published
 title: Mapping functional brain networks with example methods
 authors:
-  - {name: 'Li, Jian'}
+  - name: Li, Jian
 thesis:
   degree: Ph.D.
   school: Example University

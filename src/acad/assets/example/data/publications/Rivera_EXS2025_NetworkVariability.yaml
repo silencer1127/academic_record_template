@@ -4,8 +4,9 @@ type: abstract
 status: published
 title: Individual variability of functional networks in a fictional cohort
 authors:
-  - {name: 'Rivera, Sofia M.', mentee: true}
-  - {name: 'Li, Jian'}
+  - name: Rivera, Sofia M.
+    mentee: true
+  - name: Li, Jian
 event:
   name: Annual Meeting of the Example Society for Neuroimaging
   abbrev: EXS
