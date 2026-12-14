@@ -302,7 +302,13 @@ def build_md(
         typer.echo(f"{len(todo)} papers in the corpus")
         return
     if not docling_available():
-        typer.echo("docling is not installed; run `uv sync --extra pdf2md`.", err=True)
+        typer.echo(
+            "docling is not installed in this acad's environment. If you ran `acad`, "
+            "reinstall it with the extra: uv tool install --force "
+            "\"acad[pdf2md] @ git+https://github.com/silencer1127/academic_record_template\". "
+            "If you ran `uv run acad`, run `uv sync --extra pdf2md` first.",
+            err=True,
+        )
         raise typer.Exit(code=1)
     result = build_fulltext(db, Docling, ids, force, formulas,
                             progress=lambda m: typer.echo(m))

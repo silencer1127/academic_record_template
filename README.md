@@ -908,7 +908,7 @@ Then `uv sync` there, and run every command as `uv run acad …`: code changes i
 | `N validation errors; run acad validate first` | Run `acad validate`; each line gives file:line |
 | `command not found: acad` | `uv tool update-shell`, then open a new terminal window |
 | `typst not found` / `ghostscript not found` | `brew install typst ghostscript` |
-| `docling is not installed` | Install `acad` with `[pdf2md]` (§8.1) |
+| `docling is not installed` | `acad`: reinstall it with `[pdf2md]` (§8.1). `uv run acad`: `uv sync --extra pdf2md` |
 | `ACAD_CONTACT_EMAIL is not set` | Create `.env` from `.env.example` |
 | A 🌐 command shows old answers | Add `--refresh` |
 | Website shows no PDF icons | Run `acad build pdfs` before `acad build web` |

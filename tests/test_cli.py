@@ -43,3 +43,12 @@ def test_info_command():
     result = runner.invoke(app, ["info", "--root", str(SAMPLE)])
     assert result.exit_code == 0
     assert f"acad {__version__}" in result.output
+
+
+def test_build_md_without_docling_names_both_fixes(monkeypatch):
+    monkeypatch.setattr("acad.outputs.fulltext.docling_available", lambda: False)
+    result = runner.invoke(app, ["build", "md", "--root", str(SAMPLE)])
+    assert result.exit_code == 1
+    assert "uv tool install --force" in result.output
+    assert "acad[pdf2md]" in result.output
+    assert "uv sync --extra pdf2md" in result.output
